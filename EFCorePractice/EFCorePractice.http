@@ -1,0 +1,40 @@
+@EFCorePractice_HostAddress = http://localhost:5257
+@studentId = 1
+
+GET {{EFCorePractice_HostAddress}}/student/list
+Accept: application/json
+
+###
+
+GET {{EFCorePractice_HostAddress}}/student/{{studentId}}
+Accept: application/json
+
+###
+
+POST {{EFCorePractice_HostAddress}}/student
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com",
+  "phone": "555-0100",
+  "dateOfBirth": "2005-04-15"
+}
+
+###
+
+PUT {{EFCorePractice_HostAddress}}/student/{{studentId}}
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com",
+  "phone": "555-0101",
+  "dateOfBirth": "2005-04-15"
+}
+
+###
+
+DELETE {{EFCorePractice_HostAddress}}/student/{{studentId}}

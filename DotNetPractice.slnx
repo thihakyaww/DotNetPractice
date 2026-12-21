@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="DotNetPractice.AdoNet/DotNetPractice.AdoNet.csproj" Id="87c16761-aa9b-4918-bb53-d75c3bd46681" />
   <Project Path="DotNetPractice.ConsoleApp/DotNetPractice.ConsoleApp.csproj" />
+  <Project Path="DotNetPractice.ConsoleApp1/DotNetPractice.Dapper.csproj" Id="55a222d6-3d3b-4c11-90e0-5491eb914968" />
+  <Project Path="EFCorePractice/EFCorePractice.csproj" Id="6a688213-4b09-4d63-86f6-953c525e8f75" />
 </Solution>
